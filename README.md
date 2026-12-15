@@ -29,6 +29,7 @@ This repository contains a curated list of 250+ LLM libraries category wise.
 | spec-kit                  | A Spec driven development and works via git branching. Creates usefull prompt .md files as reference for LLMs | [Link](https://github.com/github/spec-kit)        | ![GitHub Repo stars](https://img.shields.io/github/stars/github/spec-kit?style=social)        |
 | skill-spector             | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.         | [Link](https://github.com/nvidia/skillspector)    | ![GitHub Repo stars](https://img.shields.io/github/stars/nvidia/skillspector?style=social)    |
 | graphify                  | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.           | [Link](https://github.com/Graphify-Labs/graphify) | ![GitHub Repo stars](https://img.shields.io/github/stars/Graphify-Labs/graphify?style=social) |
+| health-vietnam            | 5 clinical & nutrition SKILL.md agent skills, 41 calculators, 15-language health directory, and zero-auth MCP | [Link](https://github.com/healthvietnam/healthvietnam.com) | ![GitHub Repo stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=social) |
 
 ## AI apps
 
