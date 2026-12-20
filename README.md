@@ -104,6 +104,7 @@ This repository contains a curated list of 250+ LLM libraries category wise.
 | mcp-containers | Containerized versions of hundreds of MCP Servers                                                           | [Link](https://github.com/metorial/mcp-containers)         | ![GitHub Repo stars](https://img.shields.io/github/stars/metorial/mcp-containers?style=social)         |
 | TaskMaster     | A task management system for AI-driven development with Claude, designed to work seamlessly with Cursor AI. | [Link](https://github.com/eyaltoledano/claude-task-master) | ![GitHub Repo stars](https://img.shields.io/github/stars/eyaltoledano/claude-task-master?style=social) |
 | DeepMCPAgent   | Model-agnostic plug-n-play LangChain/LangGraph agents powered entirely by MCP tools over HTTP/SSE.          | [Link](https://github.com/cryxnet/deepmcpagent)            | ![GitHub Repo stars](https://img.shields.io/github/stars/cryxnet/deepmcpagent?style=social)            |
+| SealedIn MCP | Read-only discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. | [Link](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) | ![GitHub Repo stars](https://img.shields.io/github/stars/sealedin/sealedin.github.io?style=social) |
 
 # LLM Application Development
 
