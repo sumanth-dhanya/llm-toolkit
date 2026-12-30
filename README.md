@@ -346,6 +346,7 @@ A tool that helps you evaluate on multiple benchmarks is an evaluation harness
 | Phoenix                 | An open-source AI observability platform designed for experimentation, evaluation, and troubleshooting.                                                        | [Link](https://github.com/Arize-ai/phoenix)               | ![GitHub Repo stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social)               |
 | Observers               | A Lightweight Library for AI Observability.                                                                                                                    | [Link](https://github.com/cfahlgren1/observers)           | ![GitHub Repo stars](https://img.shields.io/github/stars/cfahlgren1/observers?style=social)           |
 | ContextEngineeringGuide | Beyond prompt engineering to the wider discipline of context design, orchestration, and optimization.                                                          | [Link](https://github.com/davidkimai/Context-Engineering) | ![GitHub Repo stars](https://img.shields.io/github/stars/davidkimai/Context-Engineering?style=social) |
+| NeoMundi n8n connector | Compare reported token usage at matching workflow steps across two agent missions. | [Link](https://github.com/neomundi-io/n8n-nodes-neomundi) | ![GitHub Repo stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social) |
 
 ## LLM Prompts
 
